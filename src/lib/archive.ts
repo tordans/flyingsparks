@@ -1,6 +1,6 @@
 // Shared helpers for the list pages (home, tag, year and day archives).
-import { getCollection, type CollectionEntry } from 'astro:content'
-import { POSTS_PER_PAGE, pageCount } from './pagination'
+import { type CollectionEntry, getCollection } from 'astro:content'
+import { pageCount, POSTS_PER_PAGE } from './pagination'
 import { tagSlug } from './slug'
 
 export type Post = CollectionEntry<'posts'>

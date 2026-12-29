@@ -19,7 +19,7 @@
 //   node _migration/scripts/import-wxr.mjs --limit 8  # sample (first N posts)
 //   node _migration/scripts/import-wxr.mjs --dry      # parse + report, write nothing
 
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { XMLParser } from 'fast-xml-parser'

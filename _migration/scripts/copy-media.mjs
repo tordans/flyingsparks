@@ -1,7 +1,7 @@
 // Copies every locally-referenced media file (from media-manifest.json) into
 // public/wp-content/... so the original URLs resolve 1:1 after the build.
 // Only referenced files are copied (keeps the repo lean vs. the full uploads tree).
-import { readFileSync, mkdirSync, copyFileSync, existsSync, statSync } from 'node:fs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
