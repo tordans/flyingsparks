@@ -7,6 +7,12 @@
 const strict = process.env.KNIP_STRICT === '1'
 
 export default {
+  ignoreDependencies: [
+    // Tests import `vitest` from Bun itself, so it is not in `package.json`
+    'vitest',
+    // `bun lint` loads it, see `plugins` in `bunfig.toml`
+    'eslint-plugin-compat',
+  ],
   // Trace from here — Astro pages/layouts/components plus migration scripts
   entry: [
     'astro.config.mjs',

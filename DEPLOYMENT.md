@@ -43,6 +43,6 @@ npm run preview    # serve dist/ locally
 ## Re-running the import (if WordPress data changes)
 
 ```bash
-node _migration/scripts/import-wxr.mjs   # regenerates src/content + comments
-node _migration/scripts/copy-media.mjs   # copies referenced media into public/
+bun _migration/scripts/import-wxr.mjs    # regenerates src/content + comments
+bun _migration/scripts/copy-media.mjs    # copies referenced media into public/
 ```
